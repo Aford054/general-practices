@@ -1,0 +1,106 @@
+.Subscribe-button {
+
+    background-color: rgb(200, 0, 0);
+     color: white;
+     border: none;
+    height: 30px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: opacity 0.15s;
+    }
+    
+    .Subscribe-button:hover{
+    opacity: 0.7;
+    
+    }
+    .Subscribe-button:active{
+    opacity: 0.4;
+    }
+    
+    .GOOD{
+        background-color:whitesmoke;
+        color: blue;
+        width: 300px;
+        height: 500px;
+        border-color: blue;
+        border-width: 15px;
+        border-radius: 8px;
+        margin-left: 400px;
+        margin-right: 400px;
+        }
+
+
+    .join-button{
+    background-color: white;
+    border-color: rgb(41, 118, 211);
+    border-style: solid;
+    border-width: 1px;
+    color:rgb(41, 118, 211);
+    height: 36px;
+    width: 62px;
+    border-radius: 2px;
+    cursor: pointer;
+    transform: background-colour 1s,
+    colour 1s;
+    }
+    .join-button:hover{
+    background-color:rgb(41, 118, 211);
+    color: white;
+    
+    }
+    
+    .join-button:active{
+        opacity: 0.7;
+    }
+    
+    
+    
+    .Tweet-button{
+    background-color: rgb(9, 148, 241);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 70px;
+    border-radius: 18px;
+    font-weight:bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: box-shadow 0.15s;
+    }
+    .Tweet-button:hover{
+        color: blue;
+    }
+
+div{
+color: blue;
+font-size: larger;
+font-style: italic;
+font-weight: bold;
+text-align: justify;
+margin-top: 40px;
+border-style:double;
+border-color: green;
+width: 400px;
+border-width: 5rem;
+padding-top: 15px;
+padding-bottom: 15px;
+padding-right: 15px;
+padding-left: 15px;
+margin-left: 16rem;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

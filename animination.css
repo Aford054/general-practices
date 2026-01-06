@@ -1,0 +1,90 @@
+/*animination 1*/
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition: width 1s, height 1s, background-color 1s;
+}
+.box:hover{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+/*animination 2*/
+.card{
+    margin-top: 50px;
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    animation: scale 2s infinite;
+}
+
+@keyframes scale {
+    0%{
+     transform: scale(1);
+
+     background-color: blueviolet;
+    }
+    50%{
+        transform: scale(1.5);
+
+     background-color: orange;
+    }
+    100%{
+        transform: scale(1);
+
+     background-color: green;
+    }
+    
+
+}
+/*animination 3*/
+.main{
+    margin-top: 50px;
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    animation: rotate 2s infinite;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/*animination 4*/
+.shape{
+    margin-top: 50px;
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.shape:hover{
+    opacity: 1;
+}
+/*animination 5*/
+.mo{
+    background-color: palevioletred;
+    width: 100%;
+    height:150px;
+}
+.moving-object{
+    margin-top: 50px;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    animation: moveobject 4s linear infinite;
+}  
+@keyframes moveobject {
+    0%{
+        left: 0;
+    }
+    100%{
+        left: calc(100%-50px);
+    }
+}
